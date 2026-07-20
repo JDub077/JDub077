@@ -67,6 +67,37 @@ A team-built digital heritage experience presenting the Xiao Ke Ding through a 3
 - **Stack / 技术栈：** `Vue 3` `TypeScript` `Three.js` `Vue Router` `Vite`
 - **Links / 链接：** [Source](https://github.com/JDub077/NJU-Museum-Keding) · [Live Demo](https://jdub077.github.io/NJU-Museum-Keding/)
 
+## Collaborative Projects / 参与项目
+
+### Rokid AR 旅行助手 — Team Project · Private Repositories
+
+面向 Rokid AR 眼镜的 Android 旅行助手与 AI 服务。负责移动端主页与核心页面重构、游记卡片生成与编辑、Vlog 分享和地图跳转等功能，并开发基于 LangGraph 的游记生成 Agent，串联视觉理解、信息检索与内容生成流程。
+
+A companion Android travel assistant and AI service for Rokid AR glasses. I contributed major mobile UI and product features—including journal-card generation and editing, vlog sharing, and map navigation—and developed a LangGraph-based journal agent connecting vision, retrieval, and content generation.
+
+- **Role / 职责：** Android 端核心功能开发、UI 重构与游记生成 Agent 开发
+- **Stack / 技术栈：** `Android` `Java` `FastAPI` `Python` `LangGraph` `VLM/LLM` `SSE`
+
+> The repositories remain private. No source code, credentials, or internal interfaces are disclosed here.
+
+> 仓库保持私有，此处不公开源码、凭据或内部接口。
+
+### [南雍寻迹 · NJU Map](https://github.com/white-bear233/NJU_Map)
+
+南京大学鼓楼校区导览微信小程序。参与前端开发，负责照片墙、路线详情、景点详情等页面从初版实现到重构与整合。
+
+A WeChat Mini Program for exploring Nanjing University's Gulou campus. I contributed the picture wall, route-detail, and spot-detail experiences from initial implementation through refactoring and integration.
+
+`WeChat Mini Program` `JavaScript` `WXML` `WXSS`
+
+### [MiniMoonBit Compiler](https://github.com/YYYYimo/MiniMoonbit-Compiler)
+
+2024 全球 MoonBit 编程创新赛编程语言设计与实现赛道作品。参与 RISC-V 代码生成阶段的初版实现，为编译器从语法分析、类型检查到 RISC-V/JavaScript 后端的完整链路提供支持。
+
+A 2024 MoonBit Programming Innovation Contest entry. I contributed to the initial RISC-V code-generation stage of a compiler pipeline spanning parsing, type checking, intermediate transformations, and RISC-V/JavaScript backends.
+
+`MoonBit` `Compiler` `RISC-V` `Code Generation`
+
 ## More Projects / 更多项目
 
 ### [NJU-YZTer](https://github.com/JDub077/NJU-YZTer)
@@ -97,11 +128,11 @@ A full-stack web application for academic paper search, classification, and visu
 
 | Area | Technologies |
 | --- | --- |
-| **Frontend** | React, Next.js, Vue, TypeScript, Tailwind CSS, Three.js |
+| **Frontend** | React, Next.js, Vue, TypeScript, Tailwind CSS, Three.js, Android, WeChat Mini Program |
 | **Backend** | FastAPI, Express, Flask, Spring Boot, SQLAlchemy |
-| **Data & AI** | LLM Applications, OpenSMILE, scikit-learn, XGBoost, ONNX, pandas |
+| **Data & AI** | LLM Applications, LangGraph, OpenSMILE, scikit-learn, XGBoost, ONNX, pandas |
 | **Data Stores** | PostgreSQL, MySQL, SQLite, Redis, Supabase |
-| **Engineering** | WebSocket, Docker, Nginx, GitHub Actions, Capacitor |
+| **Engineering** | WebSocket, SSE, Docker, Nginx, GitHub Actions, Capacitor, RISC-V Code Generation |
 
 ## Current Focus / 当前关注
 
